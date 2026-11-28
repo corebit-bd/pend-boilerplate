@@ -51,7 +51,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### FastAPI (MIT License)
 
-- **Version** : >=0.163.1,<1.0
+- **Version** : >=0.165.0,<1.0
 - **Copyright** : Sebastián Ramírez
 - **License** : MIT
 - **Website** : https://fastapi.tiangolo.com/
@@ -187,7 +187,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Expo (MIT License)
 
-- **Version** : 58.0.23
+- **Version** : 58.0.26
 - **Copyright** : Expo Contributors
 - **License** : MIT
 - **Website** : https://expo.dev/
@@ -314,7 +314,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Redis (BSD 3-Clause License)
 
-- **Version** : >=8.1.0,<9.0
+- **Version** : >=8.2.0,<9.0
 - **Copyright** : Redis Contributors
 - **License** : BSD 3-Clause
 - **Website** : https://redis.io/
@@ -498,6 +498,6 @@ For Questions about Licensing in this Project :
 
 ---
 
-**Last Updated** : November 21, 2026
+**Last Updated** : November 29, 2026
 
 For the Main Project License, See [LICENSE](LICENSE) in the Root Directory.

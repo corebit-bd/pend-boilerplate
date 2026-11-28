@@ -11,9 +11,9 @@ The backend is built with Django >=6.1.3,<6.2 and provides a robust, scalable fo
 - **Django >=6.1.3,<6.2** - Main Application Framework
 - **Django REST Framework >=3.18.3,<4.0** - RESTful API
 - **Graphene-Django 3.2.3** - GraphQL API
-- **FastAPI >=0.163.1,<1.0** - Edge Services for High-Performance Endpoints
+- **FastAPI >=0.165.0,<1.0** - Edge Services for High-Performance Endpoints
 - **PostgreSQL 15** - Primary Database
-- **Redis >=8.1.0,<9.0** - Caching & Task Queue
+- **Redis >=8.2.0,<9.0** - Caching & Task Queue
 - **Celery >=5.7.0,<6.0** - Asynchronous Task Processing
 - **JWT (RSA256)** - Secure Authentication
 
@@ -126,7 +126,7 @@ backend/
 
 - Python 3.13+
 - PostgreSQL 15+
-- Redis >=8.1.0,<9.0
+- Redis >=8.2.0,<9.0
 - Docker & Docker Compose (**Recommended**)
 
 ### Initial Setup
@@ -387,11 +387,11 @@ black . && isort . && flake8 .
 - djangorestframework-simplejwt 5.5.1+ (JWT Auth)
 - django-filter >=26.2,<27.0
 - graphene-django 3.2.3+
-- fastapi >=0.163.1,<1.0
+- fastapi >=0.165.0,<1.0
 - uvicorn >=0.54.0,<1.0
 - pydantic >=2.14.3,<3.0
 - celery >=5.7.0,<6.0
-- redis >=8.1.0,<9.0
+- redis >=8.2.0,<9.0
 - gunicorn >=26.2.0,<27.0
 - whitenoise >=6.12.0,<7.0
 
@@ -403,11 +403,11 @@ black . && isort . && flake8 .
 - black >=26.10.1,<27.0
 - flake8 >=7.5.0,<8.0
 - isort >=9.0.2,<10.0
-- ipython >=9.18.1,<10.0
+- ipython >=9.19.1,<10.0
 - django-debug-toolbar >=8.0.0,<9.0
 - django-extensions 4.1+
 - factory-boy 3.3.3+ (Test Factories)
-- faker >=40.54.0,<41.0 (Fake Data Generation)
+- faker >=40.63.0,<41.0 (Fake Data Generation)
 
 ## 🔒 Security
 
@@ -693,4 +693,4 @@ ALLOWED_HOSTS=localhost,127.0.0.1,yourdomain.com
 
 PEND is licensed under the MIT License. See the [LICENSE](LICENSE) File for more details.
 
-**Last Updated** : November 21, 2026
+**Last Updated** : November 29, 2026

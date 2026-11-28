@@ -5,6 +5,29 @@ All Notable Changes to the PEND Boilerplate Project will be Documented in this F
 The Format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this Project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+# [1.0.48] - November 29, 2026
+
+- **Backend** :
+  - **`fastapi`** Updated Requirement from `<1.0,>=0.163.1` to `>=0.165.0,<1.0`.
+  - **`watchdog`** Updated Requirement from `>=7.1.0` to `>=7.1.1`.
+  - **`redis`** Updated Requirement from `<9.0,>=8.1.0` to `>=8.2.0,<9.0`.
+  - **`ipython`** Updated Requirement from `<10.0,>=9.18.1` to `>=9.19.1,<10.0`.
+  - **`faker`** Updated Requirement from `<41.0,>=40.54.0` to `>=40.63.0,<41.0`.
+- **Frontend** :
+  - **`@hookform/resolvers`** Bumped from `5.9.2` to `7.0.9`.
+  - **`@storybook/addon-a11y`** Bumped from `10.6.7` to `10.6.8`.
+  - **`tailwind-merge`** Bumped from `3.7.0` to `3.7.1`.
+  - **`@testing-library/jest-dom`** Bumped from `7.0.1` to `8.0.0`.
+  - **`eslint-plugin-storybook`** Bumped from `10.6.5` to `10.6.8`.
+- **Mobile** :
+  - **`@hookform/resolvers`** Bumped from `7.0.7` to `7.0.9`.
+  - **`expo-constants`** Bumped from `58.0.15` to `58.0.16`.
+  - **`@react-navigation/bottom-tabs`** Bumped from `7.21.0` to `7.22.0`.
+  - **`@react-navigation/stack`** Bumped from `7.12.1` to `7.12.2`.
+  - **`expo`** Bumped from `58.0.23` to `58.0.26`.
+
+---
+
 # [1.0.47] - November 21, 2026
 
 - **Backend** :
@@ -1513,4 +1536,4 @@ When using this Boilerplate for Your Projects :
 
 ---
 
-**Status** : ✅ Production Ready | **Version** : 1.0.47 | **Released** : November 21, 2026
+**Status** : ✅ Production Ready | **Version** : 1.0.48 | **Released** : November 29, 2026

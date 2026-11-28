@@ -96,10 +96,10 @@ This Boilerplate serves as a **Template** for Rapidly Scaffolding New Projects w
 
 - **Django >=6.1.3,<6.2** - Web Framework
 - **Django REST Framework >=3.18.3,<4.0** - RESTful APIs
-- **FastAPI >=0.163.1,<1.0** - High-Performance Edge Services
+- **FastAPI >=0.165.0,<1.0** - High-Performance Edge Services
 - **Graphene-Django 3.2.3** - GraphQL Implementation
 - **PostgreSQL 15** - Primary Database
-- **Redis >=8.1.0,<9.0** - Caching & Task Queue
+- **Redis >=8.2.0,<9.0** - Caching & Task Queue
 - **Celery >=5.7.0,<6.0** - Background Tasks
 - **Gunicorn >=26.2.0,<27.0** + **Whitenoise >=6.12.0,<7.0** - Production Serving
 
@@ -115,7 +115,7 @@ This Boilerplate serves as a **Template** for Rapidly Scaffolding New Projects w
 
 ### Mobile
 
-- **Expo 58.0.23** - ReactJS Native Framework
+- **Expo 58.0.26** - ReactJS Native Framework
 - **React Native** - Cross-Platform Mobile Application Development
 
 ### DevOps
@@ -1357,6 +1357,6 @@ This ensures we stay within GitHub's 10GB limit while maintaining fast build spe
 
 **Built with ❤️ by [@corebit-bd](https://github.com/corebit-bd)**
 
-**Version** : 1.0.47
-**Last Updated** : November 21, 2026  
+**Version** : 1.0.48
+**Last Updated** : November 29, 2026  
 **Status** : Production Ready & Scaffolding Ready ✅
