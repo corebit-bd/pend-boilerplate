@@ -35,7 +35,7 @@
     "@storybook/addon-a11y": "^10.6.8",
     "@storybook/addon-docs": "^10.6.7",
     "@storybook/addon-onboarding": "^10.6.6",
-    "@storybook/addon-vitest": "^10.6.4",
+    "@storybook/addon-vitest": "^10.6.9",
     "@storybook/nextjs-vite": "^10.6.7",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^8.0.0",
