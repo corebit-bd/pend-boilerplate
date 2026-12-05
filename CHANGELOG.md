@@ -5,6 +5,28 @@ All Notable Changes to the PEND Boilerplate Project will be Documented in this F
 The Format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this Project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+# [1.0.49] - December 05, 2026
+
+- **Backend** :
+  - **`pydantic`** Updated Requirement from `<3.0,>=2.14.3` to `>=2.14.4,<3.0`.
+  - **`gunicorn`** Requirement Updated from `<27.0,>=26.2.0` to `>=27.0.1,<28.0`.
+  - **`uvicorn`** Updated Requirement from `<1.0,>=0.54.0` to `>=0.55.0,<1.0`.
+  - **`google-genai`** Requirement Updated from `>=3.4.0` to `>=3.6.1`.
+- **Frontend** :
+  - **`@hookform/resolvers`** Bumped from `7.0.9` to `7.0.10`.
+  - **`vite`** Bumped from `8.3.5` to `8.4.0`.
+  - **`@storybook/addon-vitest`** Bumped from `10.6.5` to `10.6.9`.
+  - **`cypress`** Bumped from `16.2.1` to `16.4.0`.
+  - **`postcss`** Bumped from `8.5.33` to `8.5.34`.
+- **Mobile** :
+  - **`expo-secure-store`** Bumped from `58.0.2` to `58.0.3`.
+  - **`expo`** Bumped from `58.0.26` to `58.1.0`.
+  - **`@reduxjs/toolkit`** Bumped from `2.14.0` to `2.16.0`.
+  - **`@hookform/resolvers`** Bumped from `7.0.9` to `7.0.10`.
+  - **`@types/react`** Bumped from `19.3.0` to `19.3.3`.
+
+---
+
 # [1.0.48] - November 29, 2026
 
 - **Backend** :
@@ -1536,4 +1558,4 @@ When using this Boilerplate for Your Projects :
 
 ---
 
-**Status** : ✅ Production Ready | **Version** : 1.0.48 | **Released** : November 29, 2026
+**Status** : ✅ Production Ready | **Version** : 1.0.49 | **Released** : December 05, 2026

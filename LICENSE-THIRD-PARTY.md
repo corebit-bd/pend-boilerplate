@@ -83,7 +83,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Gunicorn (MIT License)
 
-- **Version** : >=26.2.0,<27.0
+- **Version** : >=27.0.1,<28.0
 - **Copyright** : Benoit Chesneau & Contributors
 - **License** : MIT
 - **Website** : https://gunicorn.org/
@@ -187,7 +187,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Expo (MIT License)
 
-- **Version** : 58.0.26
+- **Version** : 58.1.0
 - **Copyright** : Expo Contributors
 - **License** : MIT
 - **Website** : https://expo.dev/
@@ -294,7 +294,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### `google-genai` (Apache License 2.0)
 
-- **Version** : Latest
+- **Version** : `>=3.6.1`
 - **Copyright** : Google LLC
 - **License** : Apache License 2.0
 - **Website** : https://github.com/googleapis/python-genai
@@ -498,6 +498,6 @@ For Questions about Licensing in this Project :
 
 ---
 
-**Last Updated** : November 29, 2026
+**Last Updated** : December 05, 2026
 
 For the Main Project License, See [LICENSE](LICENSE) in the Root Directory.

@@ -388,11 +388,11 @@ black . && isort . && flake8 .
 - django-filter >=26.2,<27.0
 - graphene-django 3.2.3+
 - fastapi >=0.165.0,<1.0
-- uvicorn >=0.54.0,<1.0
-- pydantic >=2.14.3,<3.0
+- uvicorn >=0.55.0,<1.0
+- pydantic >=2.14.4,<3.0
 - celery >=5.7.0,<6.0
 - redis >=8.2.0,<9.0
-- gunicorn >=26.2.0,<27.0
+- gunicorn >=27.0.1,<28.0
 - whitenoise >=6.12.0,<7.0
 
 ### Development Dependencies (requirements-dev.txt)
@@ -693,4 +693,4 @@ ALLOWED_HOSTS=localhost,127.0.0.1,yourdomain.com
 
 PEND is licensed under the MIT License. See the [LICENSE](LICENSE) File for more details.
 
-**Last Updated** : November 29, 2026
+**Last Updated** : December 05, 2026
