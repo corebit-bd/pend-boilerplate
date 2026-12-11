@@ -19,7 +19,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Django (BSD 3-Clause License)
 
-- **Version** : >=6.1.3,<6.2
+- **Version** : `>=6.1.3,<6.2`
 - **Copyright** : Django Software Foundation & Individual Ccontributors
 - **License** : BSD 3-Clause
 - **Website** : https://www.djangoproject.com/
@@ -27,7 +27,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Django REST Framework (BSD 3-Clause License)
 
-- **Version** : >=3.18.3,<4.0
+- **Version** : `>=3.18.3,<4.0`
 - **Copyright** : Tom Christie & Individual Contributors
 - **License** : BSD 3-Clause
 - **Website** : https://www.django-rest-framework.org/
@@ -51,7 +51,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### FastAPI (MIT License)
 
-- **Version** : >=0.165.0,<1.0
+- **Version** : `>=0.165.2,<1.0`
 - **Copyright** : Sebastián Ramírez
 - **License** : MIT
 - **Website** : https://fastapi.tiangolo.com/
@@ -59,7 +59,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Celery (BSD 3-Clause License)
 
-- **Version** : >=5.7.0,<6.0
+- **Version** : `>=5.7.0,<6.0`
 - **Copyright** : Ask Solem & Contributors
 - **License** : BSD 3-Clause
 - **Website** : https://docs.celeryq.dev/
@@ -83,7 +83,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Gunicorn (MIT License)
 
-- **Version** : >=27.0.1,<28.0
+- **Version** : `>=27.0.1,<28.0`
 - **Copyright** : Benoit Chesneau & Contributors
 - **License** : MIT
 - **Website** : https://gunicorn.org/
@@ -91,7 +91,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Whitenoise (MIT License)
 
-- **Version** : >=6.12.0,<7.0
+- **Version** : `>=6.12.0,<7.0`
 - **Copyright** : David Evans & Contributors
 - **License** : MIT
 - **Website** : http://whitenoise.evans.io/
@@ -187,7 +187,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Expo (MIT License)
 
-- **Version** : 58.1.0
+- **Version** : `58.1.1`
 - **Copyright** : Expo Contributors
 - **License** : MIT
 - **Website** : https://expo.dev/
@@ -215,7 +215,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### `pytest` (MIT License)
 
-- **Version** : >=9.2.0,<10.0
+- **Version** : `>=9.2.0,<10.0`
 - **Copyright** : Holger Krekel & `pytest-dev` Team
 - **License** : MIT
 - **Website** : https://pytest.org/
@@ -223,7 +223,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### `pytest-django` (BSD 3-Clause License)
 
-- **Version** : >=4.14.0,<5.0
+- **Version** : `>=4.14.0,<5.0`
 - **Copyright** : `pytest-django` Contributors
 - **License** : BSD 3-Clause
 - **Website** : https://pytest-django.readthedocs.io/
@@ -247,7 +247,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Storybook (MIT License)
 
-- **Version** : 10.6.7
+- **Version** : `10.6.7`
 - **Copyright** : Storybook Contributors
 - **License** : MIT
 - **Website** : https://storybook.js.org/
@@ -255,7 +255,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Black (MIT License)
 
-- **Version** : >=26.10.1,<27.0
+- **Version** : `>=26.12.0,<27.0`
 - **Copyright** : Łukasz Langa & Contributors
 - **License** : MIT
 - **Website** : https://black.readthedocs.io/
@@ -263,7 +263,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Flake8 (MIT License)
 
-- **Version** : >=7.5.0,<8.0
+- **Version** : `>=7.5.0,<8.0`
 - **Copyright** : Ian Stapleton Cordasco & Contributors
 - **License** : MIT
 - **Website** : https://flake8.pycqa.org/
@@ -271,7 +271,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### `isort` (MIT License)
 
-- **Version** : >=9.0.2,<10.0
+- **Version** : `>=9.0.2,<10.0`
 - **Copyright** : Timothy Crosley
 - **License** : MIT
 - **Website** : https://pycqa.github.io/isort/
@@ -294,7 +294,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### `google-genai` (Apache License 2.0)
 
-- **Version** : `>=3.6.1`
+- **Version** : `>=3.8.0`
 - **Copyright** : Google LLC
 - **License** : Apache License 2.0
 - **Website** : https://github.com/googleapis/python-genai
@@ -314,7 +314,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Redis (BSD 3-Clause License)
 
-- **Version** : >=8.2.0,<9.0
+- **Version** : `>=8.2.0,<9.0`
 - **Copyright** : Redis Contributors
 - **License** : BSD 3-Clause
 - **Website** : https://redis.io/
@@ -498,6 +498,6 @@ For Questions about Licensing in this Project :
 
 ---
 
-**Last Updated** : December 05, 2026
+**Last Updated** : December 12, 2026
 
 For the Main Project License, See [LICENSE](LICENSE) in the Root Directory.
