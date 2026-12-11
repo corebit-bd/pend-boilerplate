@@ -900,7 +900,7 @@ npm run storybook -- --no-manager-cache
   "react-dom": "^19.2.8",
   "@reduxjs/toolkit": "^2.13.0",
   "react-redux": "^9.2.0",
-  "axios": "^1.20.0",
+  "axios": "^1.22.0",
   "zod": "^4.6.5",
   "react-hook-form": "^7.92.0",
   "@hookform/resolvers": "^7.0.10",
@@ -976,4 +976,4 @@ npm run storybook -- --no-manager-cache
 
 PEND is licensed under the MIT License. See the [LICENSE](LICENSE) File for more details.
 
-**Last Updated** : December 05, 2026
+**Last Updated** : December 12, 2026
