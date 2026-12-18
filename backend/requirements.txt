@@ -34,7 +34,7 @@ pydantic>=2.14.4,<3.0
 
 # Task Queue
 celery>=5.7.0,<6.0
-redis>=8.2.0,<9.0
+redis>=8.2.1,<9.0
 
 # Production Server
 gunicorn>=27.0.1,<28.0
