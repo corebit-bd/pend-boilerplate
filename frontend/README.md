@@ -917,7 +917,7 @@ npm run storybook -- --no-manager-cache
 {
   "@testing-library/react": "^16.3.0",
   "@testing-library/jest-dom": "^8.0.0",
-  "@testing-library/user-event": "^14.6.1",
+  "@testing-library/user-event": "^14.6.15",
   "jest": "^30.3.0",
   "jest-environment-jsdom": "^30.5.2",
   "@types/jest": "^30.0.0",
@@ -925,7 +925,7 @@ npm run storybook -- --no-manager-cache
   "eslint": "9.39.5",
   "eslint-config-next": "^16.4.6",
   "@types/node": "^26",
-  "@types/react": "^19.2.18",
+  "@types/react": "^19.3.4",
   "@types/react-dom": "^19.2.4",
   "typescript": "^6",
   "storybook": "^10.6.7"
@@ -976,4 +976,4 @@ npm run storybook -- --no-manager-cache
 
 PEND is licensed under the MIT License. See the [LICENSE](LICENSE) File for more details.
 
-**Last Updated** : December 12, 2026
+**Last Updated** : December 21, 2026
