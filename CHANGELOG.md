@@ -5,6 +5,31 @@ All Notable Changes to the PEND Boilerplate Project will be Documented in this F
 The Format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this Project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.51] - December 20, 2026
+
+### Upgraded
+
+- **Backend** :
+  - **`fastapi`** Updated Requirement from `<1.0,>=0.165.2` to `>=0.168.1,<1.0`.
+  - **`faker`** Updated Requirement from `<41.0,>=40.63.0` to `>=40.69.0,<41.0`.
+  - **`google-genai`** Requirement Updated from `>=3.8.0` to `>=3.11.1`.
+  - **`redis`** Updated Requirement from `<9.0,>=8.2.0` to `>=8.2.1,<9.0`.
+  - **`uvicorn`** Updated Requirement from `<1.0,>=0.56.0` to `>=0.58.0,<1.0`.
+- **Frontend** :
+  - **`@types/node`** Bumped from `26.6.6` to `26.6.12`.
+  - **`@testing-library/user-event`** Bumped from `14.6.8` to `14.6.15`.
+  - **`postcss`** Bumped from `8.5.34` to `8.5.35`.
+  - **`@types/react`** Bumped from `19.3.0` to `19.3.4`.
+  - **`@vitest/coverage-v8`** Bumped from `5.1.0` to `5.1.2`.
+- **Mobile** :
+  - **`@hookform/resolvers`** Bumped from `7.0.10` to `7.0.20`.
+  - **`@types/react`** Bumped from `19.3.3` to `19.3.4`.
+  - **`expo-status-bar`** Bumped from `58.0.5` to `58.0.6`.
+  - **`expo-secure-store`** Bumped from `58.0.3` to `58.0.4`.
+  - **`react-hook-form`** Bumped from `7.92.0` to `7.93.0`.
+
+---
+
 ## [1.0.50] - December 12, 2026
 
 ### Upgraded
@@ -1598,4 +1623,4 @@ When using this Boilerplate for Your Projects :
 
 ---
 
-**Status** : ✅ Production Ready | **Version** : 1.0.50 | **Released** : December 12, 2026
+**Status** : ✅ Production Ready | **Version** : 1.0.51 | **Released** : December 20, 2026

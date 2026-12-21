@@ -51,7 +51,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### FastAPI (MIT License)
 
-- **Version** : `>=0.165.2,<1.0`
+- **Version** : `>=0.168.1,<1.0`
 - **Copyright** : Sebastián Ramírez
 - **License** : MIT
 - **Website** : https://fastapi.tiangolo.com/
@@ -294,7 +294,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### `google-genai` (Apache License 2.0)
 
-- **Version** : `>=3.8.0`
+- **Version** : `>=3.11.1`
 - **Copyright** : Google LLC
 - **License** : Apache License 2.0
 - **Website** : https://github.com/googleapis/python-genai
@@ -314,7 +314,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Redis (BSD 3-Clause License)
 
-- **Version** : `>=8.2.0,<9.0`
+- **Version** : `>=8.2.1,<9.0`
 - **Copyright** : Redis Contributors
 - **License** : BSD 3-Clause
 - **Website** : https://redis.io/
@@ -498,6 +498,6 @@ For Questions about Licensing in this Project :
 
 ---
 
-**Last Updated** : December 12, 2026
+**Last Updated** : December 21, 2026
 
 For the Main Project License, See [LICENSE](LICENSE) in the Root Directory.
