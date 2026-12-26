@@ -2,20 +2,20 @@
 
 ## 📋 Overview
 
-The backend is built with Django >=6.1.3,<6.2 and provides a robust, scalable foundation for the PEND boilerplate. It implements a multi-tenant, headless architecture with support for REST, GraphQL, and FastAPI edge services.
+The backend is built with Django `>=6.1.4,<6.2` and provides a robust, scalable foundation for the PEND boilerplate. It implements a multi-tenant, headless architecture with support for REST, GraphQL, and FastAPI edge services.
 
 ## 🏗️ Architecture
 
 ### Core Technologies
 
-- **Django >=6.1.3,<6.2** - Main Application Framework
-- **Django REST Framework >=3.18.3,<4.0** - RESTful API
-- **Graphene-Django 3.2.3** - GraphQL API
-- **FastAPI >=0.168.1,<1.0** - Edge Services for High-Performance Endpoints
+- **Django `>=6.1.4,<6.2`** - Main Application Framework
+- **Django REST Framework `>=3.18.3,<4.0`** - RESTful API
+- **Graphene-Django `3.2.3`** - GraphQL API
+- **FastAPI `>=0.168.4,<1.0`** - Edge Services for High-Performance Endpoints
 - **PostgreSQL 15** - Primary Database
-- **Redis >=8.2.1,<9.0** - Caching & Task Queue
-- **Celery >=5.7.0,<6.0** - Asynchronous Task Processing
-- **JWT (RSA256)** - Secure Authentication
+- **Redis `>=8.2.1,<9.0`** - Caching & Task Queue
+- **Celery `>=5.7.0,<6.0`** - Asynchronous Task Processing
+- **JWT (`RSA256`)** - Secure Authentication
 
 ### Design Patterns
 
@@ -378,36 +378,36 @@ black . && isort . && flake8 .
 
 ### Production Dependencies (requirements.txt)
 
-- Django >=6.1.3,<6.2 (LTS)
-- djangorestframework >=3.18.3,<4.0
-- django-cors-headers 4.9+
-- psycopg2-binary >=2.9.13,<3.0
-- django-environ >=0.14.0,<1.0
-- drf-yasg >=1.21.18,<2.0 (API Documentation)
-- djangorestframework-simplejwt 5.5.1+ (JWT Auth)
-- django-filter >=26.2,<27.0
-- graphene-django 3.2.3+
-- fastapi >=0.168.1,<1.0
-- uvicorn >=0.58.0,<1.0
-- pydantic >=2.14.4,<3.0
-- celery >=5.7.0,<6.0
-- redis >=8.2.1,<9.0
-- gunicorn >=27.0.1,<28.0
-- whitenoise >=6.12.0,<7.0
+- Django `>=6.1.4,<6.2` (LTS)
+- djangorestframework `>=3.18.3,<4.0`
+- django-cors-headers `4.9+`
+- psycopg2-binary `>=2.9.13,<3.0`
+- django-environ `>=0.14.0,<1.0`
+- drf-yasg `>=1.21.18,<2.0` (API Documentation)
+- djangorestframework-simplejwt `5.5.1+` (JWT Auth)
+- django-filter `>=26.2,<27.0`
+- graphene-django `3.2.3+`
+- fastapi `>=0.168.4,<1.0`
+- uvicorn `>=0.58.0,<1.0`
+- pydantic `>=2.14.4,<3.0`
+- celery `>=5.7.0,<6.0`
+- redis `>=8.2.1,<9.0`
+- gunicorn `>=27.0.1,<28.0`
+- whitenoise `>=6.12.0,<7.0`
 
 ### Development Dependencies (requirements-dev.txt)
 
-- pytest >=9.2.0,<10.0
-- pytest-django >=4.14.0,<5.0
-- pytest-cov >=7.1.0,<8.0
-- black >=26.12.0,<27.0
-- flake8 >=7.5.0,<8.0
-- isort >=9.0.2,<10.0
-- ipython >=9.19.1,<10.0
-- django-debug-toolbar >=9.0.0,<10.0
-- django-extensions 4.1+
-- factory-boy 3.3.3+ (Test Factories)
-- faker >=40.69.0,<41.0 (Fake Data Generation)
+- pytest `>=9.2.0,<10.0`
+- pytest-django `>=4.14.0,<5.0`
+- pytest-cov `>=7.1.0,<8.0`
+- black `>=26.12.0,<27.0`
+- flake8 `>=7.5.0,<8.0`
+- isort `>=9.0.2,<10.0`
+- ipython `>=9.19.1,<10.0`
+- django-debug-toolbar `>=9.0.0,<10.0`
+- django-extensions `4.1+`
+- factory-boy `3.3.3+` (Test Factories)
+- faker `>=40.83.0,<41.0` (Fake Data Generation)
 
 ## 🔒 Security
 
@@ -693,4 +693,4 @@ ALLOWED_HOSTS=localhost,127.0.0.1,yourdomain.com
 
 PEND is licensed under the MIT License. See the [LICENSE](LICENSE) File for more details.
 
-**Last Updated** : December 21, 2026
+**Last Updated** : December 26, 2026

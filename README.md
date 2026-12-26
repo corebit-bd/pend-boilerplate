@@ -94,28 +94,28 @@ This Boilerplate serves as a **Template** for Rapidly Scaffolding New Projects w
 
 ### Backend
 
-- **Django >=6.1.3,<6.2** - Web Framework
-- **Django REST Framework >=3.18.3,<4.0** - RESTful APIs
-- **FastAPI >=0.168.1,<1.0** - High-Performance Edge Services
-- **Graphene-Django 3.2.3** - GraphQL Implementation
-- **PostgreSQL 15** - Primary Database
-- **Redis >=8.2.1,<9.0** - Caching & Task Queue
-- **Celery >=5.7.0,<6.0** - Background Tasks
-- **Gunicorn >=27.0.1,<28.0 + Whitenoise >=6.12.0,<7.0** - Production Serving
+- **Django `>=6.1.4,<6.2`** - Web Framework
+- **Django REST Framework `>=3.18.3,<4.0`** - RESTful APIs
+- **FastAPI `>=0.168.4,<1.0`** - High-Performance Edge Services
+- **Graphene-Django `3.2.3`** - GraphQL Implementation
+- **PostgreSQL `15`** - Primary Database
+- **Redis `>=8.2.1,<9.0`** - Caching & Task Queue
+- **Celery `>=5.7.0,<6.0`** - Background Tasks
+- **Gunicorn `>=27.0.1,<28.0` + Whitenoise `>=6.12.0,<7.0`** - Production Serving
 
 ### Frontend
 
-- **NextJS 16** - ReactJS Framework with App Router
+- **NextJS `16`** - ReactJS Framework with App Router
 - **TypeScript** - Type-Safe JavaScript
-- **Tailwind CSS v4** - Utility-First CSS
+- **Tailwind CSS `v4`** - Utility-First CSS
 - **Redux Toolkit** - State Management
 - **React Hook Form** + **Zod** - Form Handling & Validation
-- **Storybook 10.6.7** - Component Documentation
+- **Storybook `10.6.7`** - Component Documentation
 - **Jest** + **ReactJS Testing Library** - Testing
 
 ### Mobile
 
-- **Expo 58.1.1** - ReactJS Native Framework
+- **Expo `59.0.6`** - ReactJS Native Framework
 - **React Native** - Cross-Platform Mobile Application Development
 
 ### DevOps
@@ -127,7 +127,7 @@ This Boilerplate serves as a **Template** for Rapidly Scaffolding New Projects w
 
 ### Testing & Quality
 
-- \*\*pytest >=9.2.0,<10.0 - Python Testing
+- **pytest** `>=9.2.0,<10.0` - Python Testing
 - **Jest** - JavaScript Testing
 - **Codecov** - Code Coverage Reporting
 - **Trivy** - Security Vulnerability Scanning
@@ -141,8 +141,8 @@ This Boilerplate serves as a **Template** for Rapidly Scaffolding New Projects w
 ### Prerequisites
 
 - **Docker** & **Docker Compose** (Recommended)
-- **Python 3.13+** (For Local Backend Development)
-- **NodeJS 24+** (For Local Frontend Development)
+- **Python `3.13`+** (For Local Backend Development)
+- **NodeJS `24+`** (For Local Frontend Development)
 - **Git** for Version Control
 
 ### Installation
@@ -1357,6 +1357,6 @@ This ensures we stay within GitHub's 10GB limit while maintaining fast build spe
 
 **Built with ❤️ by [@corebit-bd](https://github.com/corebit-bd)**
 
-**Version** : 1.0.51
-**Last Updated** : December 21, 2026  
+**Version** : 1.0.52
+**Last Updated** : December 26, 2026  
 **Status** : Production Ready & Scaffolding Ready ✅
