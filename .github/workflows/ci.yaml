@@ -384,7 +384,7 @@ jobs:
   # Mobile Build - iOS (Only on "main" & "devEnv" Branches)
   mobile-build-ios:
     name: Build iOS Application
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     needs: mobile-tests
     timeout-minutes: 40
     if: |
