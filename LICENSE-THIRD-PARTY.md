@@ -19,7 +19,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Django (BSD 3-Clause License)
 
-- **Version** : `>=6.1.3,<6.2`
+- **Version** : `>=6.1.4,<6.2`
 - **Copyright** : Django Software Foundation & Individual Ccontributors
 - **License** : BSD 3-Clause
 - **Website** : https://www.djangoproject.com/
@@ -51,7 +51,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### FastAPI (MIT License)
 
-- **Version** : `>=0.168.1,<1.0`
+- **Version** : `>=0.168.4,<1.0`
 - **Copyright** : Sebastián Ramírez
 - **License** : MIT
 - **Website** : https://fastapi.tiangolo.com/
@@ -187,7 +187,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### Expo (MIT License)
 
-- **Version** : `58.1.1`
+- **Version** : `59.0.6`
 - **Copyright** : Expo Contributors
 - **License** : MIT
 - **Website** : https://expo.dev/
@@ -294,7 +294,7 @@ This Document contains the Licenses & Notices for 3rd Party Software Included in
 
 ### `google-genai` (Apache License 2.0)
 
-- **Version** : `>=3.11.1`
+- **Version** : `>=3.12.0`
 - **Copyright** : Google LLC
 - **License** : Apache License 2.0
 - **Website** : https://github.com/googleapis/python-genai
@@ -498,6 +498,6 @@ For Questions about Licensing in this Project :
 
 ---
 
-**Last Updated** : December 21, 2026
+**Last Updated** : December 26, 2026
 
 For the Main Project License, See [LICENSE](LICENSE) in the Root Directory.

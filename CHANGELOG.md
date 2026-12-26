@@ -5,6 +5,30 @@ All Notable Changes to the PEND Boilerplate Project will be Documented in this F
 The Format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this Project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.52] - December 26, 2026
+
+### Upgraded
+
+- **Backend** :
+  - **`django`** Updated Requirement from `<6.2,>=6.1.3` to `>=6.1.4,<6.2`.
+  - **`faker`** Updated Requirement from `<41.0,>=40.69.0` to `>=40.83.0,<41.0`.
+  - **`google-genai`** Requirement Updated from `>=3.11.1` to `>=3.12.0`.
+  - **`fastapi`** Updated Requirement from `<1.0,>=0.168.1` to `>=0.168.4,<1.0`.
+- **Frontend** :
+  - **`@vitest/browser-playwright`** Bumped from `5.1.0` to `5.1.2`.
+  - **`tailwind-merge`** Bumped from `3.7.1` to `3.7.3`.
+  - **`cypress`** Bumped from `16.4.0` to `16.6.0`.
+  - **`react-hook-form`** Bumped from `7.92.0` to `7.94.0`.
+  - **`@storybook/nextjs-vite`** Bumped from `11.0.5` to `11.0.7`.
+- **Mobile** :
+  - **`react-hook-form`** Bumped from `7.93.0` to `7.94.0`.
+  - **`typescript`** Bumped from `7.0.2` to `7.1.2`.
+  - **`react-redux`** Bumped from `9.3.1` to `9.3.2`.
+  - **`@hookform/resolvers`** Bumped from `7.0.20` to `7.0.25`.
+  - **`expo`** Bumped from `58.1.1` to `59.0.6`.
+
+---
+
 ## [1.0.51] - December 20, 2026
 
 ### Upgraded
@@ -1623,4 +1647,4 @@ When using this Boilerplate for Your Projects :
 
 ---
 
-**Status** : ✅ Production Ready | **Version** : 1.0.51 | **Released** : December 20, 2026
+**Status** : ✅ Production Ready | **Version** : 1.0.52 | **Released** : December 26, 2026

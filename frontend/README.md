@@ -902,10 +902,10 @@ npm run storybook -- --no-manager-cache
   "react-redux": "^9.2.0",
   "axios": "^1.22.0",
   "zod": "^4.6.5",
-  "react-hook-form": "^7.92.0",
+  "react-hook-form": "^7.94.0",
   "@hookform/resolvers": "^7.0.10",
   "clsx": "^2.1.1",
-  "tailwind-merge": "^3.7.1",
+  "tailwind-merge": "^3.7.3",
   "@types/react-redux": "^7.1.34",
   "tar": "^7.5.22"
 }
@@ -921,7 +921,7 @@ npm run storybook -- --no-manager-cache
   "jest": "^30.3.0",
   "jest-environment-jsdom": "^30.5.2",
   "@types/jest": "^30.0.0",
-  "cypress": "^16.4.0",
+  "cypress": "^16.6.0",
   "eslint": "9.39.5",
   "eslint-config-next": "^16.4.6",
   "@types/node": "^26",
@@ -976,4 +976,4 @@ npm run storybook -- --no-manager-cache
 
 PEND is licensed under the MIT License. See the [LICENSE](LICENSE) File for more details.
 
-**Last Updated** : December 21, 2026
+**Last Updated** : December 26, 2026
